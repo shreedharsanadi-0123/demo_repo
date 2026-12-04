@@ -96,6 +96,21 @@
           </div>
         </div>
       </div>
+      <div class="field">
+        <div class="row" style="align-items:flex-end">
+          <div class="flex">
+            <label for="confirm password"> Confirm Password</label>
+            <input id="password" name="password" type="password" autocomplete="current-password" required
+                   minlength="6" placeholder="••••••••">
+            <div id="passwordError" class="error" role="alert" aria-live="polite" style="display:none"></div>
+          </div>
+          <div style="margin-top:22px">
+            <button type="button" id="togglePass" class="show-pass" aria-pressed="false" aria-controls="password">
+              Show
+            </button>
+          </div>
+        </div>
+      </div>
 
       <div class="actions">
         <label class="remember">
